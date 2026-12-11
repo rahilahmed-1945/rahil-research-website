@@ -39,3 +39,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# secrets and credentials (never commit)
+*.key
+*.p12
+*.pfx
+secrets*
+credentials*.json
+.npmrc
+
+# editor / OS / local tooling
+.vscode/
+.idea/
+Thumbs.db
+.claude/settings.local.json
+*.log
